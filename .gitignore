@@ -1,0 +1,27 @@
+# Node.js
+node_modules/
+npm-debug.log*
+
+# React Build
+build/
+
+# Java
+target/
+*.class
+
+# IDE
+.vscode/
+.settings/
+.project
+.classpath
+
+# Environment Variables
+.env
+*.env
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db

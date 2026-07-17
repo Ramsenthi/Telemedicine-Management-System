@@ -1,0 +1,377 @@
+/* User Profile Page Stylesheet - Premium Glassmorphic Healthcare Portal */
+
+.profile-container {
+    padding: 24px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.profile-layout-grid {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 28px;
+    align-items: start;
+}
+
+/* Glass Cards styling */
+.profile-glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.04);
+    margin-bottom: 24px;
+}
+
+/* Avatar Upload styling */
+.profile-avatar-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.profile-avatar-wrapper {
+    position: relative;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 4px solid white;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    margin-bottom: 16px;
+    cursor: pointer;
+}
+
+.profile-avatar-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-avatar-fallback {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #60a5fa 0%, #2563eb 100%);
+    color: white;
+    font-size: 3.5rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatar-upload-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(15, 23, 42, 0.6);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    font-size: 0.8rem;
+    font-weight: 600;
+    gap: 4px;
+}
+
+.profile-avatar-wrapper:hover .avatar-upload-overlay {
+    opacity: 1;
+}
+
+.profile-meta h3 {
+    margin: 0 0 4px 0;
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.profile-role-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.profile-role-badge.patient {
+    background: rgba(16, 185, 129, 0.1);
+    color: #10b981;
+}
+
+.profile-role-badge.doctor {
+    background: rgba(59, 130, 246, 0.1);
+    color: #2563eb;
+}
+
+.profile-role-badge.admin {
+    background: rgba(139, 92, 246, 0.1);
+    color: #8b5cf6;
+}
+
+.profile-quick-details {
+    width: 100%;
+    margin-top: 24px;
+    border-top: 1px solid rgba(226, 232, 240, 0.6);
+    padding-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.quick-detail-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.88rem;
+}
+
+.quick-detail-item .label {
+    color: #64748b;
+    font-weight: 500;
+}
+
+.quick-detail-item .value {
+    color: #1e293b;
+    font-weight: 600;
+}
+
+/* Sections tabs content styling */
+.profile-content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.profile-content-header h4 {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.profile-grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+/* Vitals & Health Indicator components styling */
+.vital-display-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+}
+
+.vital-icon-box {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+}
+
+.vital-icon-box.bp { background: rgba(239, 68, 68, 0.1); color: #ef4444; }
+.vital-icon-box.hr { background: rgba(244, 63, 94, 0.1); color: #f43f5e; }
+.vital-icon-box.rr { background: rgba(59, 130, 246, 0.1); color: #3b82f6; }
+.vital-icon-box.temp { background: rgba(245, 158, 11, 0.1); color: #f59e0b; }
+.vital-icon-box.spo2 { background: rgba(16, 185, 129, 0.1); color: #10b981; }
+
+.vital-info-block {
+    display: flex;
+    flex-direction: column;
+}
+
+.vital-info-block .vital-label {
+    font-size: 0.8rem;
+    color: #64748b;
+    font-weight: 500;
+}
+
+.vital-info-block .vital-value {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+/* BMI Badge Styling */
+.bmi-pill {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    display: inline-block;
+}
+
+.bmi-pill.underweight { background: rgba(59, 130, 246, 0.1); color: #3b82f6; }
+.bmi-pill.normal { background: rgba(16, 185, 129, 0.1); color: #10b981; }
+.bmi-pill.overweight { background: rgba(245, 158, 11, 0.1); color: #f59e0b; }
+.bmi-pill.obese { background: rgba(239, 68, 68, 0.1); color: #ef4444; }
+
+/* List block items */
+.history-tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.history-tag {
+    background: rgba(226, 232, 240, 0.6);
+    border: 1px solid rgba(203, 213, 225, 0.5);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    color: #334155;
+    font-weight: 600;
+}
+
+/* Medical History/Chronic illnesses lists */
+.bullet-list {
+    margin: 0;
+    padding-left: 20px;
+    color: #475569;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.bullet-list li {
+    margin-bottom: 6px;
+}
+
+/* Doctor availability row inside profile */
+.availability-calendar-profile {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.profile-slot-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    border-radius: 12px;
+}
+
+.profile-slot-time {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 0.9rem;
+}
+
+.profile-slot-status {
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 12px;
+    text-transform: uppercase;
+}
+
+.profile-slot-status.available { background: rgba(16, 185, 129, 0.1); color: #10b981; }
+.profile-slot-status.booked { background: rgba(239, 68, 68, 0.1); color: #ef4444; }
+
+/* Edit modal styles */
+.profile-modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(15, 23, 42, 0.4);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    z-index: 1050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.profile-modal-content {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 24px;
+    width: 100%;
+    max-width: 720px;
+    max-height: 85vh;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-modal-body {
+    padding: 24px;
+    overflow-y: auto;
+    flex-grow: 1;
+}
+
+.profile-form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.profile-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.profile-form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.profile-form-group label {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #475569;
+}
+
+.profile-form-control {
+    padding: 10px 12px;
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.8);
+    color: #1e293b;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.profile-form-control:focus {
+    border-color: #2563eb;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+    .profile-layout-grid {
+        grid-template-columns: 1fr;
+    }
+}

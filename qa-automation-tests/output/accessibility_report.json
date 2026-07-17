@@ -1,0 +1,50 @@
+[
+  {
+    "step": "Patient Dashboard",
+    "id": "button-name",
+    "impact": "critical",
+    "description": "Ensure buttons have discernible text",
+    "help": "Buttons must have discernible text",
+    "nodes": ".toggle-btn"
+  },
+  {
+    "step": "Patient Dashboard",
+    "id": "color-contrast",
+    "impact": "serious",
+    "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "nodes": ".profile-info > span"
+  },
+  {
+    "step": "Patient Dashboard",
+    "id": "heading-order",
+    "impact": "moderate",
+    "description": "Ensure the order of headings is semantically correct",
+    "help": "Heading levels should only increase by one",
+    "nodes": ".stat-card:nth-child(1) > h4; .stat-card:nth-child(2) > h4; .stat-card:nth-child(3) > h4; .stat-card:nth-child(4) > h4"
+  },
+  {
+    "step": "Patient Dashboard",
+    "id": "landmark-one-main",
+    "impact": "moderate",
+    "description": "Ensure the document has a main landmark",
+    "help": "Document should have one main landmark",
+    "nodes": "html"
+  },
+  {
+    "step": "Patient Dashboard",
+    "id": "page-has-heading-one",
+    "impact": "moderate",
+    "description": "Ensure that the page, or at least one of its frames contains a level-one heading",
+    "help": "Page should contain a level-one heading",
+    "nodes": "html"
+  },
+  {
+    "step": "Patient Dashboard",
+    "id": "region",
+    "impact": "moderate",
+    "description": "Ensure all page content is contained by landmarks",
+    "help": "All page content should be contained by landmarks",
+    "nodes": ".navbar-left; input; .clock; .profile-info; .dashboard > h2; .stat-card:nth-child(1) > h4; .stat-card:nth-child(1) > h2; .stat-card:nth-child(1) > p; .stat-card:nth-child(2) > h4; .stat-card:nth-child(2) > h2; .stat-card:nth-child(2) > p; .stat-card:nth-child(3) > h4; .stat-card:nth-child(3) > h2; .stat-card:nth-child(3) > p; .stat-card:nth-child(4) > h4; .stat-card:nth-child(4) > h2; .stat-card:nth-child(4) > p"
+  }
+]

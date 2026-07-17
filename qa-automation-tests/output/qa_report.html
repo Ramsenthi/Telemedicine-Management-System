@@ -1,0 +1,426 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Hospital Management System - QA E2E Execution Report</title>
+        <meta charset="utf-8" />
+        <style>
+            body { font-family: 'Segoe UI', Roboto, sans-serif; background: #f8fafc; color: #1e293b; margin: 0; padding: 30px; }
+            .container { max-width: 1200px; margin: 0 auto; background: #ffffff; padding: 40px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1); }
+            h1 { font-size: 2.25rem; font-weight: 800; color: #0f172a; margin-top: 0; border-bottom: 2px solid #e2e8f0; padding-bottom: 15px; }
+            h2 { font-size: 1.5rem; font-weight: 700; color: #1e293b; margin-top: 35px; border-left: 4px solid #2563eb; padding-left: 10px; }
+            .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 20px; }
+            .card { background: #f1f5f9; padding: 20px; border-radius: 8px; text-align: center; }
+            .card h3 { margin: 0; font-size: 0.85rem; text-transform: uppercase; color: #64748b; }
+            .card p { margin: 10px 0 0 0; font-size: 2rem; font-weight: 700; color: #0f172a; }
+            table { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 0.95rem; }
+            th, td { padding: 12px 15px; text-align: left; border-bottom: 1px solid #e2e8f0; }
+            th { background: #f8fafc; font-weight: 600; color: #475569; }
+            tr:hover { background: #f8fafc; }
+            .badge { padding: 4px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; }
+            .badge-role { background: #e0f2fe; color: #0369a1; padding: 4px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: 600; }
+            .badge-critical { background: #fee2e2; color: #991b1b; }
+            .badge-high { background: #ffedd5; color: #c2410c; }
+            .badge-medium { background: #fef9c3; color: #854d0e; }
+            .badge-low { background: #f0fdf4; color: #166534; }
+            .status-badge { padding: 4px 8px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; }
+            .status-pass { background: #dcfce7; color: #15803d; }
+            .status-fail { background: #fee2e2; color: #b91c1c; }
+            .thumb { max-width: 80px; border-radius: 4px; border: 1px solid #cbd5e1; cursor: pointer; transition: transform 0.2s; }
+            .thumb:hover { transform: scale(1.1); }
+            .recommendations { background: #eff6ff; border-left: 4px solid #2563eb; padding: 20px; border-radius: 8px; margin-top: 20px; }
+            .recommendations ul { margin: 0; padding-left: 20px; }
+            .recommendations li { margin-bottom: 10px; line-height: 1.6; }
+            .video-link { margin-top: 15px; display: inline-block; background: #2563eb; color: white; padding: 10px 20px; border-radius: 6px; text-decoration: none; font-weight: 600; }
+            .video-link:hover { background: #1d4ed8; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>🏥 Hospital Management System - QA Test Report</h1>
+            <p style="color:#64748b;margin-top:-10px;">Automated Autonomous E2E Browser Testing Execution Summary</p>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>Total Tests Executed</h3>
+                    <p>16</p>
+                </div>
+                <div class="card">
+                    <h3>Passed Cases</h3>
+                    <p style="color:#16a34a;">15</p>
+                </div>
+                <div class="card">
+                    <h3>Failed Cases</h3>
+                    <p style="color:#dc2626;">1</p>
+                </div>
+                <div class="card">
+                    <h3>Accessibility Issues</h3>
+                    <p style="color:#ea580c;">6</p>
+                </div>
+            </div>
+
+            <h2>📹 Execution Video</h2>
+            <p>The complete sequence of tests across all roles and responsive viewports has been recorded as a video.</p>
+            <a href="execution_video.mp4" class="video-link" target="_blank">Play E2E Video (.mp4)</a>
+
+            <h2>📝 Test Execution Matrix</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Test Case Title</th>
+                        <th>Role</th>
+                        <th>Expected Behavior</th>
+                        <th>Actual Behavior</th>
+                        <th>Status</th>
+                        <th>Screenshot</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+        <tr>
+            <td style="font-weight:600;">TC-R-Desktop</td>
+            <td><strong>Responsive Layout and URL lockouts (Desktop)</strong></td>
+            <td><span class="badge-role">ANONYMOUS</span></td>
+            <td>Redirect to Login form / lock out of pages</td>
+            <td>Locked out, Login form displayed</td>
+            <td><span class="status-badge status-pass">PASS</span></td>
+            <td>
+                <a href="screenshots/1784276597139_direct_load_Desktop.png" target="_blank"><img src="screenshots/1784276597139_direct_load_Desktop.png" class="thumb" /></a>
+            </td>
+        </tr>
+    
+        <tr>
+            <td style="font-weight:600;">TC-R-Laptop</td>
+            <td><strong>Responsive Layout and URL lockouts (Laptop)</strong></td>
+            <td><span class="badge-role">ANONYMOUS</span></td>
+            <td>Redirect to Login form / lock out of pages</td>
+            <td>Locked out, Login form displayed</td>
+            <td><span class="status-badge status-pass">PASS</span></td>
+            <td>
+                <a href="screenshots/1784276598279_direct_load_Laptop.png" target="_blank"><img src="screenshots/1784276598279_direct_load_Laptop.png" class="thumb" /></a>
+            </td>
+        </tr>
+    
+        <tr>
+            <td style="font-weight:600;">TC-R-Tablet</td>
+            <td><strong>Responsive Layout and URL lockouts (Tablet)</strong></td>
+            <td><span class="badge-role">ANONYMOUS</span></td>
+            <td>Redirect to Login form / lock out of pages</td>
+            <td>Locked out, Login form displayed</td>
+            <td><span class="status-badge status-pass">PASS</span></td>
+            <td>
+                <a href="screenshots/1784276599371_direct_load_Tablet.png" target="_blank"><img src="screenshots/1784276599371_direct_load_Tablet.png" class="thumb" /></a>
+            </td>
+        </tr>
+    
+        <tr>
+            <td style="font-weight:600;">TC-R-Mobile</td>
+            <td><strong>Responsive Layout and URL lockouts (Mobile)</strong></td>
+            <td><span class="badge-role">ANONYMOUS</span></td>
+            <td>Redirect to Login form / lock out of pages</td>
+            <td>Locked out, Login form displayed</td>
+            <td><span class="status-badge status-pass">PASS</span></td>
+            <td>
+                <a href="screenshots/1784276600408_direct_load_Mobile.png" target="_blank"><img src="screenshots/1784276600408_direct_load_Mobile.png" class="thumb" /></a>
+            </td>
+        </tr>
+    
+        <tr>
+            <td style="font-weight:600;">TC-AUTH-01</td>
+            <td><strong>Authentication validation - Invalid credentials</strong></td>
+            <td><span class="badge-role">ANONYMOUS</span></td>
+            <td>Displays "Invalid Username or Password" alert</td>
+            <td>Alert shown correctly</td>
+            <td><span class="status-badge status-pass">PASS</span></td>
+            <td>
+                <a href="screenshots/1784276603114_login_wrong_credentials_error.png" target="_blank"><img src="screenshots/1784276603114_login_wrong_credentials_error.png" class="thumb" /></a>
+            </td>
+        </tr>
+    
+        <tr>
+            <td style="font-weight:600;">TC-PAT-01</td>
+            <td><strong>Patient authentication and Dashboard loading</strong></td>
+            <td><span class="badge-role">PATIENT</span></td>
+            <td>Redirects to Dashboard displaying role PATIENT</td>
+            <td>Successfully logged in and validated role PATIENT</td>
+            <td><span class="status-badge status-pass">PASS</span></td>
+            <td>
+                <a href="screenshots/1784276652449_patient_dashboard.png" target="_blank"><img src="screenshots/1784276652449_patient_dashboard.png" class="thumb" /></a>
+            </td>
+        </tr>
+    
+        <tr>
+            <td style="font-weight:600;">TC-PAT-APPOINTMENTS</td>
+            <td><strong>Patient view Appointments</strong></td>
+            <td><span class="badge-role">PATIENT</span></td>
+            <td>Loads Appointments correctly</td>
+            <td>Failed to load Appointments content</td>
+            <td><span class="status-badge status-fail">FAIL</span></td>
+            <td>
+                <a href="screenshots/1784276658305_patient_appointments.png" target="_blank"><img src="screenshots/1784276658305_patient_appointments.png" class="thumb" /></a>
+            </td>
+        </tr>
+    
+        <tr>
+            <td style="font-weight:600;">TC-PAT-MY_CONSULTATIONS</td>
+            <td><strong>Patient view My Consultations</strong></td>
+            <td><span class="badge-role">PATIENT</span></td>
+            <td>Loads My Consultations correctly</td>
+            <td>Successfully displayed My Consultations page</td>
+            <td><span class="status-badge status-pass">PASS</span></td>
+            <td>
+                <a href="screenshots/1784276660985_patient_my_consultations.png" target="_blank"><img src="screenshots/1784276660985_patient_my_consultations.png" class="thumb" /></a>
+            </td>
+        </tr>
+    
+        <tr>
+            <td style="font-weight:600;">TC-PAT-MEDICAL_RECORDS</td>
+            <td><strong>Patient view Medical Records</strong></td>
+            <td><span class="badge-role">PATIENT</span></td>
+            <td>Loads Medical Records correctly</td>
+            <td>Successfully displayed Medical Records page</td>
+            <td><span class="status-badge status-pass">PASS</span></td>
+            <td>
+                <a href="screenshots/1784276663475_patient_medical_records.png" target="_blank"><img src="screenshots/1784276663475_patient_medical_records.png" class="thumb" /></a>
+            </td>
+        </tr>
+    
+        <tr>
+            <td style="font-weight:600;">TC-PAT-MEDICAL_FILES</td>
+            <td><strong>Patient view Medical Files</strong></td>
+            <td><span class="badge-role">PATIENT</span></td>
+            <td>Loads Medical Files correctly</td>
+            <td>Successfully displayed Medical Files page</td>
+            <td><span class="status-badge status-pass">PASS</span></td>
+            <td>
+                <a href="screenshots/1784276665959_patient_medical_files.png" target="_blank"><img src="screenshots/1784276665959_patient_medical_files.png" class="thumb" /></a>
+            </td>
+        </tr>
+    
+        <tr>
+            <td style="font-weight:600;">TC-PAT-PRESCRIPTIONS</td>
+            <td><strong>Patient view Prescriptions</strong></td>
+            <td><span class="badge-role">PATIENT</span></td>
+            <td>Loads Prescriptions correctly</td>
+            <td>Successfully displayed Prescriptions page</td>
+            <td><span class="status-badge status-pass">PASS</span></td>
+            <td>
+                <a href="screenshots/1784276668445_patient_prescriptions.png" target="_blank"><img src="screenshots/1784276668445_patient_prescriptions.png" class="thumb" /></a>
+            </td>
+        </tr>
+    
+        <tr>
+            <td style="font-weight:600;">TC-PAT-BILLS</td>
+            <td><strong>Patient view Bills</strong></td>
+            <td><span class="badge-role">PATIENT</span></td>
+            <td>Loads Bills correctly</td>
+            <td>Successfully displayed Bills page</td>
+            <td><span class="status-badge status-pass">PASS</span></td>
+            <td>
+                <a href="screenshots/1784276670914_patient_bills.png" target="_blank"><img src="screenshots/1784276670914_patient_bills.png" class="thumb" /></a>
+            </td>
+        </tr>
+    
+        <tr>
+            <td style="font-weight:600;">TC-PAT-SYMPTOM_CHECKER</td>
+            <td><strong>Patient view Symptom Checker</strong></td>
+            <td><span class="badge-role">PATIENT</span></td>
+            <td>Loads Symptom Checker correctly</td>
+            <td>Successfully displayed Symptom Checker page</td>
+            <td><span class="status-badge status-pass">PASS</span></td>
+            <td>
+                <a href="screenshots/1784276673409_patient_symptom_checker.png" target="_blank"><img src="screenshots/1784276673409_patient_symptom_checker.png" class="thumb" /></a>
+            </td>
+        </tr>
+    
+        <tr>
+            <td style="font-weight:600;">TC-PAT-DIET_RECOMMENDATION</td>
+            <td><strong>Patient view Diet Recommendation</strong></td>
+            <td><span class="badge-role">PATIENT</span></td>
+            <td>Loads Diet Recommendation correctly</td>
+            <td>Successfully displayed Diet Recommendation page</td>
+            <td><span class="status-badge status-pass">PASS</span></td>
+            <td>
+                <a href="screenshots/1784276675891_patient_diet_recommendation.png" target="_blank"><img src="screenshots/1784276675891_patient_diet_recommendation.png" class="thumb" /></a>
+            </td>
+        </tr>
+    
+        <tr>
+            <td style="font-weight:600;">TC-PAT-FEEDBACK</td>
+            <td><strong>Patient view Feedback</strong></td>
+            <td><span class="badge-role">PATIENT</span></td>
+            <td>Loads Feedback correctly</td>
+            <td>Successfully displayed Feedback page</td>
+            <td><span class="status-badge status-pass">PASS</span></td>
+            <td>
+                <a href="screenshots/1784276678368_patient_feedback.png" target="_blank"><img src="screenshots/1784276678368_patient_feedback.png" class="thumb" /></a>
+            </td>
+        </tr>
+    
+        <tr>
+            <td style="font-weight:600;">TC-SEC-02</td>
+            <td><strong>Security: Role-based REST lockouts (Patient -> Save Settings)</strong></td>
+            <td><span class="badge-role">PATIENT</span></td>
+            <td>Returns HTTP 403 Forbidden</td>
+            <td>Correctly returned HTTP 403 Forbidden</td>
+            <td><span class="status-badge status-pass">PASS</span></td>
+            <td>
+                <a href="screenshots/1784276652449_patient_dashboard.png" target="_blank"><img src="screenshots/1784276652449_patient_dashboard.png" class="thumb" /></a>
+            </td>
+        </tr>
+    
+                </tbody>
+            </table>
+
+            <h2>🚨 Identified UI & Network Bugs</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Bug ID</th>
+                        <th>Severity</th>
+                        <th>Title</th>
+                        <th>Category</th>
+                        <th>Description / Logs</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+            <tr>
+                <td style="font-weight:600;">BUG-1</td>
+                <td><span class="badge badge-medium">Medium</span></td>
+                <td><strong>Failed Network Request: login</strong></td>
+                <td>Network Error</td>
+                <td style="font-size:0.85rem;color:#64748b;">Request to http://localhost:8080/api/auth/login failed with error: net::ERR_ABORTED</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight:600;">BUG-2</td>
+                <td><span class="badge badge-medium">Medium</span></td>
+                <td><strong>Failed Network Request: login</strong></td>
+                <td>Network Error</td>
+                <td style="font-size:0.85rem;color:#64748b;">Request to http://localhost:8080/api/auth/login failed with error: net::ERR_ABORTED</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight:600;">BUG-3</td>
+                <td><span class="badge badge-medium">Medium</span></td>
+                <td><strong>HTTP 403 on localhost:8080/settings</strong></td>
+                <td>API/Network Error</td>
+                <td style="font-size:0.85rem;color:#64748b;">API endpoint http://localhost:8080/settings returned error status code: 403</td>
+            </tr>
+        
+            <tr>
+                <td style="font-weight:600;">BUG-4</td>
+                <td><span class="badge badge-medium">Medium</span></td>
+                <td><strong>Failed Network Request: settings</strong></td>
+                <td>Network Error</td>
+                <td style="font-size:0.85rem;color:#64748b;">Request to http://localhost:8080/settings failed with error: net::ERR_ABORTED</td>
+            </tr>
+        
+                </tbody>
+            </table>
+
+            <h2>♿ Accessibility Audit (axe-core)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Audit Area</th>
+                        <th>Impact</th>
+                        <th>Rule ID</th>
+                        <th>Description</th>
+                        <th>Target Nodes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+            <tr>
+                <td><strong>Patient Dashboard</strong></td>
+                <td><span class="badge badge-critical">CRITICAL</span></td>
+                <td><code>button-name</code></td>
+                <td>Ensure buttons have discernible text</td>
+                <td style="font-size:0.85rem;color:#64748b;">Target: <code>.toggle-btn</code></td>
+            </tr>
+        
+            <tr>
+                <td><strong>Patient Dashboard</strong></td>
+                <td><span class="badge badge-high">SERIOUS</span></td>
+                <td><code>color-contrast</code></td>
+                <td>Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds</td>
+                <td style="font-size:0.85rem;color:#64748b;">Target: <code>.profile-info > span</code></td>
+            </tr>
+        
+            <tr>
+                <td><strong>Patient Dashboard</strong></td>
+                <td><span class="badge badge-high">MODERATE</span></td>
+                <td><code>heading-order</code></td>
+                <td>Ensure the order of headings is semantically correct</td>
+                <td style="font-size:0.85rem;color:#64748b;">Target: <code>.stat-card:nth-child(1) > h4; .stat-card:nth-child(2) > h4; .stat-card:nth-child(3) > h4; .stat-card:nth-child(4) > h4</code></td>
+            </tr>
+        
+            <tr>
+                <td><strong>Patient Dashboard</strong></td>
+                <td><span class="badge badge-high">MODERATE</span></td>
+                <td><code>landmark-one-main</code></td>
+                <td>Ensure the document has a main landmark</td>
+                <td style="font-size:0.85rem;color:#64748b;">Target: <code>html</code></td>
+            </tr>
+        
+            <tr>
+                <td><strong>Patient Dashboard</strong></td>
+                <td><span class="badge badge-high">MODERATE</span></td>
+                <td><code>page-has-heading-one</code></td>
+                <td>Ensure that the page, or at least one of its frames contains a level-one heading</td>
+                <td style="font-size:0.85rem;color:#64748b;">Target: <code>html</code></td>
+            </tr>
+        
+            <tr>
+                <td><strong>Patient Dashboard</strong></td>
+                <td><span class="badge badge-high">MODERATE</span></td>
+                <td><code>region</code></td>
+                <td>Ensure all page content is contained by landmarks</td>
+                <td style="font-size:0.85rem;color:#64748b;">Target: <code>.navbar-left; input; .clock; .profile-info; .dashboard > h2; .stat-card:nth-child(1) > h4; .stat-card:nth-child(1) > h2; .stat-card:nth-child(1) > p; .stat-card:nth-child(2) > h4; .stat-card:nth-child(2) > h2; .stat-card:nth-child(2) > p; .stat-card:nth-child(3) > h4; .stat-card:nth-child(3) > h2; .stat-card:nth-child(3) > p; .stat-card:nth-child(4) > h4; .stat-card:nth-child(4) > h2; .stat-card:nth-child(4) > p</code></td>
+            </tr>
+        
+                </tbody>
+            </table>
+
+            <h2>⚡ Performance & Metrics (Web Vitals)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Step Profiled</th>
+                        <th>Page Load Time</th>
+                        <th>First Contentful Paint (FCP)</th>
+                        <th>Largest Contentful Paint (LCP)</th>
+                        <th>Cumulative Layout Shift (CLS)</th>
+                        <th>Memory Heap Usage</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+        <tr>
+            <td><strong>Patient Dashboard</strong></td>
+            <td>133 ms</td>
+            <td>208.2 ms</td>
+            <td>260.25 ms</td>
+            <td>0.019</td>
+            <td>35.57 MB</td>
+        </tr>
+    
+                </tbody>
+            </table>
+
+            <h2>💡 Recommendations & Improvements</h2>
+            <div class="recommendations">
+                <ul>
+                    <li><strong>Global Exception Handling:</strong> Currently, unhandled <code>RuntimeException</code> details (like invalid credentials and user not found) are rethrown inside <code>GlobalExceptionHandler.java</code>, printing excessive server stack traces and raw error responses. These should be caught and transformed into user-friendly HTTP 400/401 JSON objects.</li>
+                    <li><strong>Open Session In View (OSIV):</strong> Disable OSIV in Spring Boot configurations (<code>spring.jpa.open-in-view=false</code>) to mitigate database connection leaks and optimize query performance profiles during heavy parallel access load.</li>
+                    <li><strong>Axe/Contrast issues:</strong> Improve color contrast in the Sidebar text and button options to meet WCAG AA standards.</li>
+                    <li><strong>Network Error Redundancy:</strong> Implement an Axios global retry handler in the React client to gracefully handle transient network drops.</li>
+                </ul>
+            </div>
+        </div>
+    </body>
+    </html>
+    

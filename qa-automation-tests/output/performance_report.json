@@ -1,0 +1,10 @@
+[
+  {
+    "step": "Patient Dashboard",
+    "loadTime": 133,
+    "fcp": 208.2,
+    "lcp": 260.25,
+    "cls": 0.019,
+    "memory": 35.57
+  }
+]
